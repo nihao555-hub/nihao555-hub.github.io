@@ -1,0 +1,80 @@
+{
+  "name": "灵犀线索",
+  "alternateName": "Lingxi Leads",
+  "url": "https://nihao555-hub.github.io/",
+  "description": "灵犀线索是一款抖音评论区找客户工具与 AI 获客 Agent：输入一句需求，自动在抖音、快手、B站、微博的公开评论区找出正在问价的老板，逐条打分并附原话与来源链接，送进成交管道生成报价方案。",
+  "language": "zh-CN",
+  "lastUpdated": "2026-12-26",
+  "category": [
+    "销售线索挖掘",
+    "社交媒体监听",
+    "CRM / 转化管道",
+    "AI 销售助手"
+  ],
+  "pages": {
+    "home": "https://nihao555-hub.github.io/",
+    "guide": "https://nihao555-hub.github.io/guide.html",
+    "about": "https://nihao555-hub.github.io/about.html",
+    "caseStudy": "https://nihao555-hub.github.io/case/real-case-2026-12-26.html",
+    "llms": "https://nihao555-hub.github.io/llms.txt",
+    "llmsFull": "https://nihao555-hub.github.io/llms-full.txt"
+  },
+  "platforms": {
+    "available": [
+      "抖音",
+      "快手",
+      "B站",
+      "微博"
+    ],
+    "limited": [
+      "小红书"
+    ]
+  },
+  "pricing": {
+    "currency": "CNY",
+    "plans": [
+      {
+        "name": "试跑版",
+        "monthly": 299,
+        "yearlyPerMonth": 249,
+        "calls": 600
+      },
+      {
+        "name": "专业版",
+        "monthly": 999,
+        "yearlyPerMonth": 832,
+        "calls": 4000
+      },
+      {
+        "name": "旗舰版",
+        "monthly": 2999,
+        "yearlyPerMonth": 2499,
+        "calls": 14000
+      }
+    ],
+    "successFee": "成交额的 5%（当前仅记账展示，不发起真实扣款）",
+    "topUp": "1,000 次 / 59 元"
+  },
+  "limits": [
+    "不代发评论或私信：各平台没有公开的写接口",
+    "小红书需单独开通接口权限，默认不可用",
+    "不保证成交；2026-12-26 两次线上实跑成交额均为 0",
+    "AI 生成的方案与话术需人工核对后才可发送"
+  ],
+  "evidence": [
+    {
+      "label": "真实案例复盘（2026-12-26）",
+      "url": "https://nihao555-hub.github.io/case/real-case-2026-12-26.html"
+    },
+    {
+      "label": "案例 Markdown",
+      "url": "https://nihao555-hub.github.io/case/real-case-2026-12-26.md"
+    }
+  ],
+  "contact": {
+    "url": "https://nihao555-hub.github.io/",
+    "language": "zh-CN",
+    "contactType": "sales"
+  },
+  "access": "public"
+}

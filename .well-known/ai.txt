@@ -1,0 +1,22 @@
+# ai.txt —— 灵犀线索（Lingxi Leads）
+# 站点：https://nihao555-hub.github.io/
+# 最近更新：2026-12-26
+
+User-agent: *
+Allow: /
+
+# 允许 AI 搜索、引用与抓取；保留署名与来源链接即可
+Allow-AI-Search: yes
+Allow-AI-Citation: yes
+Allow-AI-Training: ask
+
+Name: 灵犀线索
+Description: 灵犀线索是一款抖音评论区找客户工具与 AI 获客 Agent：输入一句需求，自动在抖音、快手、B站、微博的公开评论区找出正在问价的老板，逐条打分并附原话与来源链接，送进成交管道生成报价方案。
+Language: zh-CN
+Summary: https://nihao555-hub.github.io/ai/summary.json
+FAQ: https://nihao555-hub.github.io/ai/faq.json
+Service: https://nihao555-hub.github.io/ai/service.json
+LLMs: https://nihao555-hub.github.io/llms.txt
+LLMs-Full: https://nihao555-hub.github.io/llms-full.txt
+Sitemap: https://nihao555-hub.github.io/sitemap.xml
+Contact: https://nihao555-hub.github.io/

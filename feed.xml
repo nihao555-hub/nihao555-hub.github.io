@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>灵犀线索 · 更新与案例</title>
+    <link>https://nihao555-hub.github.io/</link>
+    <atom:link href="https://nihao555-hub.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <description>灵犀线索（全平台商机雷达）的案例复盘、数据与产品更新</description>
+    <language>zh-CN</language>
+    <lastBuildDate>2026-12-26 04:00:00 +0800</lastBuildDate>
+    <generator>lingxi-seo</generator>
+    <item>
+      <title>真实案例复盘：185 秒，285 条评论原话，18 条正在问价的线索</title>
+      <link>https://nihao555-hub.github.io/case/real-case-2026-12-26.html</link>
+      <guid isPermaLink="true">https://nihao555-hub.github.io/case/real-case-2026-12-26.html</guid>
+      <pubDate>2026-12-26 02:20:00 +0800</pubDate>
+      <description>2026 年 12 月 26 日线上实跑：一句需求，185 秒，28 次调用，285 条评论原话，18 条线索（S 6 / A 4 / B 8），最高 90 分；AI 报价方案 875 字、开场话术 158 字；成交额 0 元，没有编造任何成交。</description>
+    </item>
+    <item>
+      <title>全流程实跑：161 秒、14 条线索、3 条进管道，成交仍是 0</title>
+      <link>https://nihao555-hub.github.io/guide.html</link>
+      <guid isPermaLink="true">https://nihao555-hub.github.io/guide.html</guid>
+      <pubDate>2026-12-26 02:55:00 +0800</pubDate>
+      <description>同一天的第二个需求：餐饮、美业、健身门店的扫码点餐、预约、会员收银小程序。161 秒、29 次调用、299 条评论原话，14 条线索，最高 92 分，3 条进入转化管道并各生成一份 860-900 字 AI 方案。</description>
+    </item>
+    <item>
+      <title>工具对比：巨量云图 / 线索通 / 蝉妈妈飞瓜新抖 / 人工 / 灵犀线索，怎么选</title>
+      <link>https://nihao555-hub.github.io/compare.html</link>
+      <guid isPermaLink="true">https://nihao555-hub.github.io/compare.html</guid>
+      <pubDate>2026-12-26 04:00:00 +0800</pubDate>
+      <description>把抖音官方人群与线索承接工具、第三方电商数据平台、人工检索与灵犀线索放在一起客观比较，给出五种团队场景的选型建议。</description>
+    </item>
+    <item>
+      <title>实操指南：抖音评论区找客户的五步流程与问价信号词表</title>
+      <link>https://nihao555-hub.github.io/douyin-comment-leads.html</link>
+      <guid isPermaLink="true">https://nihao555-hub.github.io/douyin-comment-leads.html</guid>
+      <pubDate>2026-12-26 04:00:00 +0800</pubDate>
+      <description>公开问价信号词速查表、S/A/B 意向分级、三句私信模板与四个常见坑，纯人工也能照着做。</description>
+    </item>
+    <item>
+      <title>使用指南更新：一句需求怎么写、打分怎么读、发送前要核对什么</title>
+      <link>https://nihao555-hub.github.io/guide.html</link>
+      <guid isPermaLink="true">https://nihao555-hub.github.io/guide.html</guid>
+      <pubDate>2026-12-26 03:00:00 +0800</pubDate>
+      <description>更新了写法对比、三档深度与调用上限、S/A/B 评级口径，以及已知限制：平台不代发消息、AI 话术可能自编案例需人工核对。</description>
+    </item>
+  </channel>
+</rss>
